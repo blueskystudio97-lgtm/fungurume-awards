@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connexion administrateur</title>
+</head>
+<body>
+  <main style="max-width:420px;margin:15vh auto;font-family:sans-serif">
+    <h1>Administration Fungurume Awards</h1>
+    {% if error %}<p style="color:#b91c1c">{{ error }}</p>{% endif %}
+    <form method="post">
+      {% csrf_token %}
+      <label>Email</label><br>
+      <input name="email" type="email" required style="width:100%;padding:.7rem;margin:.4rem 0 1rem"><br>
+      <label>Mot de passe</label><br>
+      <input name="password" type="password" required style="width:100%;padding:.7rem;margin:.4rem 0 1rem"><br>
+      <button type="submit" style="padding:.7rem 1rem">Se connecter</button>
+    </form>
+  </main>
+</body>
+</html>
